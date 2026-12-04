@@ -1,16 +1,3 @@
-"""
-EJDERHA - Fareyi takip eden, ates puskurten iskelet ejderha
-Calistirmak icin:  python ejderha.py
-Ekstra kutuphane gerekmez (tkinter Python ile birlikte gelir).
-
-KONTROLLER
-  Fare ............ ejderha fareyi takip eder (durursan ejderha dans eder)
-  Sol tik (basili)  ates puskurtur
-  Bosluk .......... ates yagmuru
-  1-5 ............. renk temasi (Altin, Neon Mavi, Ates, Mor, Gokkusagi)
-  R ............... ejderhayi sifirla
-  ESC ............. kapat
-"""
 import colorsys
 import math
 import random
@@ -18,7 +5,6 @@ import time
 import tkinter as tk
 import tkinter.font as tkfont
 
-# ----------------------------- AYARLAR -----------------------------
 GENISLIK = 1000
 TUVAL_YUKSEKLIK = 540
 TERMINAL_SATIR = 8
@@ -26,7 +12,6 @@ OMURGA = 72                 # omurga parca sayisi
 TAKIP_HIZI = 0.11           # ejderhanin fareyi takip hizi (0.05 yavas, 0.2 hizli)
 PARCACIK_SINIRI = 380
 ARKA = "#04050d"
-# --------------------------------------------------------------------
 
 TEMALAR = [
     {"ad": "Altın Ejderha", "bas": "#fff1b0", "son": "#a35f12", "hale": "#ffb000",
